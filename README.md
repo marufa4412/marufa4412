@@ -137,7 +137,7 @@ Research Methods
 
 - Income and the Agricultural Land Gap in Asia, 2000–2022 (manuscript under review): 14 economies, 322 country-years, panel fixed effects
 - [Financial Access & Sustainable Green Development in Bangladesh](https://marufa4412.github.io/my-blog/research/financial-access-green-development/): 998 firms, World Bank Enterprise Survey 2022, sequential mediation
-- [Dark UI Cues, FOMO & Online Impulse Buying](https://marufa4412.github.io/my-blog/research/dark-ui-fomo/): N = 154, SmartPLS 4, PLS-SEM
+- [Dark UI Cues, FOMO & Online Impulse Buying](https://marufa4412.github.io/my-blog/research/dark-ui-fomo/): N = 77, SmartPLS 4, PLS-SEM
 - Digital Payment Safety Across Countries (in progress): Global Findex 2025 + ITU Global Cybersecurity Index 2024
 
 🌐 Featured Project
