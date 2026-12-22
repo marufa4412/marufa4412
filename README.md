@@ -3,7 +3,7 @@
 Hi, I'm Marufa Akter 👋
 
 <img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=Business+Analytics+Student;Data+%26+Visualization+Enthusiast;Exploring+Analytics%2C+SQL+%26+Research;Turning+Data+into+Meaningful+Insights"
+src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=45&lines=Business+Analytics+Student;Quantitative+Researcher+in+the+Making;PLS-SEM+%7C+Econometrics+%7C+Python+%7C+R;Turning+Data+into+Meaningful+Insights"
 alt="Typing introduction"
 />
 
@@ -22,28 +22,14 @@ alt="Typing introduction"
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 &nbsp;
-<a href="https://marufa4412.github.io/my-blog/">
+<a href="https://marufa4412.github.io/my-blog/professional/">
   <img src="https://img.shields.io/badge/Portfolio-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br>
 
-<!-- Replace # with your real social links when ready -->
-
 <a href="https://www.facebook.com/marufa4412">
   <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Snapchat-FFFC00?style=flat-square&logo=snapchat&logoColor=000000" alt="Snapchat"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/>
 </a>
 
 <br><br>
@@ -57,13 +43,13 @@ alt="Profile Views"
 
 👤 About Me
 
-I'm a Business Analytics student at United International University interested in turning data into useful business insights.
+I'm a BBA student majoring in Business Analytics at United International University (CGPA 3.86, top 2% of BBA students). I turn business and economic data into evidence-based decisions, and I build websites with WordPress.
 
 📊 Interested in analytics, visualization, dashboards, and business intelligence
 
 🗄️ Building with SQL, databases, Excel, Power BI, Python, and R
 
-🔬 Exploring consumer behavior, sustainability, strategy, and research analytics
+🔬 Research: sole-author manuscript under review on the agricultural land gap in Asia; green finance (World Bank Enterprise Survey); consumer behavior (PLS-SEM)
 
 🌱 Using GitHub to learn, build, experiment, and document progress
 
@@ -136,16 +122,23 @@ Data Modeling
 
 🔬 Research
 
+Sustainability & Land Use
+Green Finance & ESG
 Consumer Behavior
-Sustainability
-Business Strategy
-Quantitative Analysis
+Econometrics & PLS-SEM
 Research Methods
 
 </td>
 
 </tr>
 </table>
+
+🔬 Research Case Studies
+
+- Income and the Agricultural Land Gap in Asia, 2000–2022 (manuscript under review): 14 economies, 322 country-years, panel fixed effects
+- [Financial Access & Sustainable Green Development in Bangladesh](https://marufa4412.github.io/my-blog/research/financial-access-green-development/): 998 firms, World Bank Enterprise Survey 2022, sequential mediation
+- [Dark UI Cues, FOMO & Online Impulse Buying](https://marufa4412.github.io/my-blog/research/dark-ui-fomo/): N = 154, SmartPLS 4, PLS-SEM
+- Digital Payment Safety Across Countries (in progress): Global Findex 2025 + ITU Global Cybersecurity Index 2024
 
 🌐 Featured Project
 
@@ -241,29 +234,11 @@ Analytics • Research • Business • Data • Learning
   <img src="https://img.shields.io/badge/Gmail-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 &nbsp;
-<a href="https://marufa4412.github.io/my-blog/">
+<a href="https://marufa4412.github.io/my-blog/professional/">
   <img src="https://img.shields.io/badge/Portfolio-Explore-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
 </a>
 
 <br><br>
-
-<!-- Replace # with your real social links when ready -->
-
-<a href="#">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Snapchat-FFFC00?style=flat-square&logo=snapchat&logoColor=000000" alt="Snapchat"/>
-</a>
-&nbsp;
-<a href="#">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"/>
-</a>
 
 <br><br>
 
